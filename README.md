@@ -8,7 +8,7 @@ LinkedIn live/dead checker.
 ![Email to LinkedIn](https://raw.githubusercontent.com/masummuntaha/Email-to-LinkedIn/refs/heads/main/Checker.jpg)
 <br><br>
 ##
-Contact: h4ck3r24@protonmail.com
+Feel free to discuss with me: h4ck3r24@protonmail.com
 ##
 
 ## 🔎 Search Keywords
